@@ -1,13 +1,14 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Dharm Maniya. Machine Learning / Data Science / Python Developer.">
+  <img src="assets/hero.svg" width="100%" alt="Dharm Maniya. AI Engineer / LLM &amp; RAG Systems / Machine Learning.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Turning data into predictive models and analytics. Building ML pipelines, clustering, and Streamlit apps. Exploring Python, scikit-learn, and end-to-end data apps. I build machine learning models, data analytics platforms, and interactive dashboards in Python. Check out my repos for classification, clustering, and forecasting projects. Right now: building DocuMind and exploring applied ML.">
+  <img src="assets/about.svg" width="100%" alt="AI Engineer building LLM apps, RAG pipelines, and ML systems. Turning data and foundation models into practical products. Exploring LangChain, Streamlit, and end-to-end AI engineering. I am an AI Engineer building LLM-powered applications, machine learning models, and interactive analytics tools in Python. Check out my repos for AI, clustering, classification, and forecasting projects. Right now: building DocuMind and shipping AI engineering projects.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dharm124"><img src="assets/link-1.svg" width="96%" alt="GitHub @Dharm124"></a>
+  <a href="https://www.linkedin.com/in/dharmmaniya"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/dharmmaniya"></a>
+  <a href="https://github.com/Dharm124"><img src="assets/link-2.svg" width="48%" alt="GitHub @Dharm124"></a>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, java, html, git, github, vscode">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, langchain, streamlit, java, html, git, github, vscode">
 </p>
 
 <p align="center">

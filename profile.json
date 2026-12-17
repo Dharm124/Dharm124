@@ -2,16 +2,17 @@
   "username": "Dharm124",
   "name": "Dharm Maniya",
   "accent": "#d7ff3c",
-  "roles": ["Machine Learning", "Data Science", "Python Developer"],
-  "chips": ["@Dharm124", "building ML projects"],
+  "roles": ["AI Engineer", "LLM & RAG Systems", "Machine Learning"],
+  "chips": ["@Dharm124", "building AI systems"],
   "headlines": [
-    "Turning data into predictive models and analytics.",
-    "Building ML pipelines, clustering, and Streamlit apps.",
-    "Exploring Python, scikit-learn, and end-to-end data apps."
+    "AI Engineer building LLM apps, RAG pipelines, and ML systems.",
+    "Turning data and foundation models into practical products.",
+    "Exploring LangChain, Streamlit, and end-to-end AI engineering."
   ],
-  "about": "I build machine learning models, data analytics platforms, and interactive dashboards in Python. Check out my repos for classification, clustering, and forecasting projects.",
-  "now": "building DocuMind and exploring applied ML.",
+  "about": "I am an AI Engineer building LLM-powered applications, machine learning models, and interactive analytics tools in Python. Check out my repos for AI, clustering, classification, and forecasting projects.",
+  "now": "building DocuMind and shipping AI engineering projects.",
   "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/dharmmaniya", "url": "https://www.linkedin.com/in/dharmmaniya"},
     {"kind": "github", "label": "GitHub", "handle": "@Dharm124", "url": "https://github.com/Dharm124"}
   ],
   "work_subtitle": "featured projects",
@@ -41,5 +42,5 @@
       "language_color": "#DA5B0B"
     }
   ],
-  "tools": ["py", "java", "html", "git", "github", "vscode"]
+  "tools": ["py", "langchain", "streamlit", "java", "html", "git", "github", "vscode"]
 }
