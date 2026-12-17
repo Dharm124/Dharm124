@@ -1,0 +1,45 @@
+{
+  "username": "Dharm124",
+  "name": "Dharm Maniya",
+  "accent": "#d7ff3c",
+  "roles": ["Machine Learning", "Data Science", "Python Developer"],
+  "chips": ["@Dharm124", "building ML projects"],
+  "headlines": [
+    "Turning data into predictive models and analytics.",
+    "Building ML pipelines, clustering, and Streamlit apps.",
+    "Exploring Python, scikit-learn, and end-to-end data apps."
+  ],
+  "about": "I build machine learning models, data analytics platforms, and interactive dashboards in Python. Check out my repos for classification, clustering, and forecasting projects.",
+  "now": "building DocuMind and exploring applied ML.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "@Dharm124", "url": "https://github.com/Dharm124"}
+  ],
+  "work_subtitle": "featured projects",
+  "projects": [
+    {
+      "repo": "credit-card-customer-segmentation",
+      "description": "Customer segmentation by spending behavior using K-Means, Elbow Method, and PCA.",
+      "language": "Jupyter Notebook",
+      "language_color": "#DA5B0B"
+    },
+    {
+      "repo": "retailpulse-analytics",
+      "description": "Retail analytics platform for forecasting, churn analysis, and Streamlit dashboards.",
+      "language": "HTML",
+      "language_color": "#e34c26"
+    },
+    {
+      "repo": "breast-cancer-classification-comparison",
+      "description": "Breast cancer classification comparing Decision Tree, Random Forest, KNN, and SVM.",
+      "language": "Jupyter Notebook",
+      "language_color": "#DA5B0B"
+    },
+    {
+      "repo": "Insurance-Cost-Predictor-ML",
+      "description": "Medical insurance cost predictor using regression modeling and EDA.",
+      "language": "Jupyter Notebook",
+      "language_color": "#DA5B0B"
+    }
+  ],
+  "tools": ["py", "java", "html", "git", "github", "vscode"]
+}
