@@ -18,10 +18,10 @@
   "work_subtitle": "featured projects",
   "projects": [
     {
-      "repo": "credit-card-customer-segmentation",
-      "description": "Customer segmentation by spending behavior using K-Means, Elbow Method, and PCA.",
-      "language": "Jupyter Notebook",
-      "language_color": "#DA5B0B"
+      "repo": "DocuMind",
+      "description": "Local-first PDF RAG assistant with FAISS + BM25 hybrid search and page citations.",
+      "language": "Python",
+      "language_color": "#3572A5"
     },
     {
       "repo": "retailpulse-analytics",
@@ -30,14 +30,14 @@
       "language_color": "#e34c26"
     },
     {
-      "repo": "breast-cancer-classification-comparison",
-      "description": "Breast cancer classification comparing Decision Tree, Random Forest, KNN, and SVM.",
+      "repo": "credit-card-customer-segmentation",
+      "description": "Customer segmentation by spending behavior using K-Means, Elbow Method, and PCA.",
       "language": "Jupyter Notebook",
       "language_color": "#DA5B0B"
     },
     {
-      "repo": "Insurance-Cost-Predictor-ML",
-      "description": "Medical insurance cost predictor using regression modeling and EDA.",
+      "repo": "breast-cancer-classification-comparison",
+      "description": "Breast cancer classification comparing Decision Tree, Random Forest, KNN, and SVM.",
       "language": "Jupyter Notebook",
       "language_color": "#DA5B0B"
     }

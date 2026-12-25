@@ -16,14 +16,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dharm124/credit-card-customer-segmentation"><img src="assets/project-1.svg" width="49%" alt="credit-card-customer-segmentation: Customer segmentation by spending behavior using K-Means, Elbow Method, and PCA."></a>
+  <a href="https://github.com/Dharm124/DocuMind"><img src="assets/project-1.svg" width="49%" alt="DocuMind: Local-first PDF RAG assistant with FAISS + BM25 hybrid search and page citations."></a>
   <a href="https://github.com/Dharm124/retailpulse-analytics"><img src="assets/project-2.svg" width="49%" alt="retailpulse-analytics: Retail analytics platform for forecasting, churn analysis, and Streamlit dashboards."></a>
-  <a href="https://github.com/Dharm124/breast-cancer-classification-comparison"><img src="assets/project-3.svg" width="49%" alt="breast-cancer-classification-comparison: Breast cancer classification comparing Decision Tree, Random Forest, KNN, and SVM."></a>
-  <a href="https://github.com/Dharm124/Insurance-Cost-Predictor-ML"><img src="assets/project-4.svg" width="49%" alt="Insurance-Cost-Predictor-ML: Medical insurance cost predictor using regression modeling and EDA."></a>
+  <a href="https://github.com/Dharm124/credit-card-customer-segmentation"><img src="assets/project-3.svg" width="49%" alt="credit-card-customer-segmentation: Customer segmentation by spending behavior using K-Means, Elbow Method, and PCA."></a>
+  <a href="https://github.com/Dharm124/breast-cancer-classification-comparison"><img src="assets/project-4.svg" width="49%" alt="breast-cancer-classification-comparison: Breast cancer classification comparing Decision Tree, Random Forest, KNN, and SVM."></a>
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, langchain, streamlit, java, html, git, github, vscode">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, java, html, git, github, vscode">
 </p>
 
 <p align="center">
