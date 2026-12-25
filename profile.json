@@ -42,5 +42,5 @@
       "language_color": "#DA5B0B"
     }
   ],
-  "tools": ["py", "java", "html", "git", "github", "vscode"]
+  "tools": ["py", "fastapi", "huggingface", "langchain", "streamlit", "java", "html", "git", "github", "vscode"]
 }
