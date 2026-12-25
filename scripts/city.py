@@ -167,7 +167,7 @@ def render(d):
         for i, (shift, f0, f1, f2) in enumerate(zip((0, -12, -21), flat, full, up)):
             col = f"hsl({hue:.0f},72%,{max(lt + shift, 6)}%)"
             flash = (f'<animate attributeName="fill" values="{col};{col};hsl({hue:.0f},100%,{min(lt + 38, 92)}%);{col};{col}" keyTimes="{kt}" dur="{LOOP}s" begin="{RIPPLE_START}s" repeatCount="indefinite"/>' if i == 0 else "")
-            g.append(f'<polygon points="{f0}" fill="{col}">'
+            g.append(f'<polygon points="{f0}" fill="{col}" stroke="#07070d" stroke-width="0.6" stroke-opacity="0.55">'
                      f'<animate attributeName="points" from="{f0}" to="{f1}" begin="{begin:.2f}s" dur=".7s" fill="freeze"/>'
                      f'<animate attributeName="points" values="{f1};{f1};{f2};{f1};{f1}" keyTimes="{kt}" dur="{LOOP}s" begin="{RIPPLE_START}s" repeatCount="indefinite"/>{flash}</polygon>')
         o.append("".join(g))
