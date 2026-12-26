@@ -7,8 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dharmmaniya"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/dharmmaniya"></a>
-  <a href="https://github.com/Dharm124"><img src="assets/link-2.svg" width="48%" alt="GitHub @Dharm124"></a>
+  <a href="https://dharmmaniya.onrender.com/"><img src="assets/link-1.svg" width="32%" alt="Portfolio dharmmaniya.onrender.com"></a>
+  <a href="https://www.linkedin.com/in/dharmmaniya"><img src="assets/link-2.svg" width="32%" alt="LinkedIn in/dharmmaniya"></a>
+  <a href="https://github.com/Dharm124"><img src="assets/link-3.svg" width="32%" alt="GitHub @Dharm124"></a>
 </p>
 
 <p align="center">
@@ -23,7 +24,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, java, html, git, github, vscode">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, fastapi, huggingface, langchain, streamlit, java, html, git, github, vscode">
 </p>
 
 <p align="center">

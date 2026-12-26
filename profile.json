@@ -12,6 +12,7 @@
   "about": "I am an AI Engineer building LLM-powered applications, machine learning models, and interactive analytics tools in Python. Check out my repos for AI, clustering, classification, and forecasting projects.",
   "now": "building DocuMind and shipping AI engineering projects.",
   "links": [
+    {"kind": "website", "label": "Portfolio", "handle": "dharmmaniya.onrender.com", "url": "https://dharmmaniya.onrender.com/"},
     {"kind": "linkedin", "label": "LinkedIn", "handle": "in/dharmmaniya", "url": "https://www.linkedin.com/in/dharmmaniya"},
     {"kind": "github", "label": "GitHub", "handle": "@Dharm124", "url": "https://github.com/Dharm124"}
   ],
