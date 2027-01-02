@@ -7,9 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://dharmmaniya.onrender.com/"><img src="assets/link-1.svg" width="32%" alt="Portfolio dharmmaniya.onrender.com"></a>
-  <a href="https://www.linkedin.com/in/dharmmaniya"><img src="assets/link-2.svg" width="32%" alt="LinkedIn in/dharmmaniya"></a>
-  <a href="https://github.com/Dharm124"><img src="assets/link-3.svg" width="32%" alt="GitHub @Dharm124"></a>
+  <a href="https://dharmmaniya.vercel.app/"><img src="assets/link-1.svg" width="48%" alt="Portfolio dharmmaniya.vercel.app"></a>
+  <a href="https://www.linkedin.com/in/dharmmaniya"><img src="assets/link-2.svg" width="48%" alt="LinkedIn in/dharmmaniya"></a>
 </p>
 
 <p align="center">
